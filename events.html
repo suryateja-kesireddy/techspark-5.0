@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Events at SRK TECHNOSPARK 2025 - Paper Presentation, Quiz, Debugging, Project Expo">
+    <title>Events – SRK TECHSPARK 2025</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <h2>MCA TECHSPARK 2025</h2>
+    <button class="hamburger" onclick="toggleNav()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <div class="nav-container" id="navMenu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="guidelines.html">Guidelines</a></li>
+            <li><a href="rules.html">Rules</a></li>
+            <li><a href="coordinators.html">Coordinators</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="header-banner">
+    <h1>Events</h1>
+    <p>Explore all the competitions of SRK TECHNOSPARK 2025</p>
+</header>
+
+<!-- EVENT GRID -->
+<div class="grid">
+
+    <div class="card">
+        <h2>Paper Presentation</h2>
+        <p>Showcase innovative research and ideas.</p>
+
+        <a href="event-paper.html">View Details</a>
+
+        <button class="btn-register" onclick="openForm('https://docs.google.com/forms/d/e/1FAIpQLSfck7kwEyxCbRQ3yse1A4k-o-9FKQDcwK2j50F1e9yjdx8dTQ/viewform?usp=dialog')">
+            Register
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>Technical Quiz</h2>
+        <p>Test your technical and analytical knowledge.</p>
+
+        <a href="event-quiz.html">View Details</a>
+
+        <button class="btn-register" onclick="openForm('https://docs.google.com/forms/d/e/1FAIpQLSfck7kwEyxCbRQ3yse1A4k-o-9FKQDcwK2j50F1e9yjdx8dTQ/viewform?usp=dialog')">
+            Register
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>Debugging & Logic Ladder</h2>
+        <p>Fix bugs and solve tricky logic problems.</p>
+
+        <a href="event-debug.html">View Details</a>
+
+        <button class="btn-register" onclick="openForm('https://docs.google.com/forms/d/e/1FAIpQLSfck7kwEyxCbRQ3yse1A4k-o-9FKQDcwK2j50F1e9yjdx8dTQ/viewform?usp=dialog')">
+            Register
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>Project Expo</h2>
+        <p>Present your innovative project or prototype.</p>
+
+        <a href="event-project.html">View Details</a>
+
+        <button class="btn-register" onclick="openForm('https://docs.google.com/forms/d/e/1FAIpQLSfck7kwEyxCbRQ3yse1A4k-o-9FKQDcwK2j50F1e9yjdx8dTQ/viewform?usp=dialog')">
+            Register
+        </button>
+    </div>
+
+</div>
+
+<!-- GOOGLE FORM MODAL -->
+<div class="modal" id="formModal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeForm()">&times;</span>
+        <iframe id="googleForm" src=""></iframe>
+    </div>
+</div>
+
+<footer>
+    © 2025 SRK Institute of Technology – MCA Department
+</footer>
+
+</body>
+</html>

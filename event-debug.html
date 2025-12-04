@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Debugging & Logic Ladder Event at SRK TECHNOSPARK 2025 - Fix bugs and solve logic problems">
+    <title>Debugging & Logic Ladder – MCA TECHSPARK 2025</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<nav>
+    <h2>SRK TECHNOSPARK 2025</h2>
+    <button class="hamburger" onclick="toggleNav()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <div class="nav-container" id="navMenu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="guidelines.html">Guidelines</a></li>
+            <li><a href="rules.html">Rules</a></li>
+            <li><a href="coordinators.html">Coordinators</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="header-banner">
+    <h1>Debugging & Logic Ladder</h1>
+</header>
+
+<div class="grid">
+
+    <div class="card">
+        <h2>About the Event</h2>
+        <p>
+            Participants will solve debugging challenges and logic puzzles in C, Java, or Python.
+            Tests coding efficiency and analytical thinking.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Challenge Types</h2>
+        <ul>
+            <li>Code Debugging</li>
+            <li>Output Prediction</li>
+            <li>Logic Building</li>
+            <li>Algorithm Puzzles</li>
+        </ul>
+    </div>
+    <div class="card">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfck7kwEyxCbRQ3yse1A4k-o-9FKQDcwK2j50F1e9yjdx8dTQ/viewform?usp=dialog" 
+       target="_blank"
+       class="toggle-btn"
+       style="display:inline-block; text-align:center;">
+       Register
+    </a>
+
+</div>
+</div>
+<div style="text-align:center; margin-top: 20px;">
+    <a href="events.html" class="btn-back">← Back to Events</a>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="formModal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeForm()">&times;</span>
+        <iframe id="googleForm" src=""></iframe>
+    </div>
+</div>
+
+<footer>
+    © 2025 SRK Institute of Technology – MCA Department
+</footer>
+
+</body>
+</html>
