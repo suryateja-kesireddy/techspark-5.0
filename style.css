@@ -778,4 +778,272 @@ footer {
     border-radius: 15px;
     padding: 20px;
 }
+.event-bg{
+    background: url("https://res.cloudinary.com/dwduryahi/image/upload/v1764921543/WhatsApp_Image_2025-12-05_at_12.34.58_93850c43_l2j9ts.jpg");
+    background-size: cover;
+    
+}
+.sch-bg{
+    background: url("https://media.istockphoto.com/id/1161898151/photo/close-up-of-calendar-and-alarm-clock-on-the-green-background-planning-for-business-meeting-or.jpg?s=612x612&w=0&k=20&c=lfdqaJBf6g9RU3iGwUhSkN1UbAtDNurReQBmISSClpI=");
+    background-size:cover;
+}
+.rule-bg{
+    background:url("https://cdn.wallpapersafari.com/52/95/whqCFv.jpg");
+    background-size:cover;
+}
+.guide-bg{
+    background:url("https://cdn.wallpapersafari.com/52/95/whqCFv.jpg");
+    background-size:cover;
+}
+.quiz-bgc1{
+    background:url("https://img.freepik.com/free-psd/3d-rendering-questions-background_23-2151455632.jpg");
+    background-size:cover;
+}
+.expo-bgc2{
+    background: url("https://res.cloudinary.com/dwduryahi/image/upload/v1764926113/male-architect-presenting-project-concept-cartoon-illustration-man-engineer-standing-near-drawing-board-explaining-project-draft-and-building-flat-illustration-vector_jats5p.jpg");
+    background-size:cover;
+}
 
+.lead-bg{
+    background:url("https://thumbs.dreamstime.com/b/illustration-features-six-stylized-individuals-arranged-two-rows-against-light-blue-circular-background-group-347898073.jpg");
+    background-size:cover;
+}
+.con-bg{
+    background:url("https://thumbs.dreamstime.com/b/illustration-features-six-stylized-individuals-arranged-two-rows-against-light-blue-circular-background-group-347898073.jpg");
+    background-size:cover;
+}
+/* ---------- RESPONSIVE TABLE ---------- */
+.schedule-table {
+    margin-left: 0;
+    float: left;
+    width: 50%;
+    margin: 20px 0;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border: 2px solid var(--border);
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 18px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 16px;
+}
+
+.schedule-table th {
+    background: var(--primary);
+    color: white;
+    font-weight: 700;
+}
+
+.schedule-table tr:hover {
+    background: var(--surface-light);
+}
+
+.schedule-table tr:last-child td {
+    border-bottom: none;
+}
+
+@media (max-width: 500px) {
+    .schedule-table {
+        width: 50%;
+        margin: 10px 0;
+        font-size: 14px;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+        padding: 14px 12px;
+        font-size: 15px;
+    }
+
+    .schedule-table thead {
+        display: none;
+    }
+
+    .schedule-table tr {
+        display: block;
+        margin-bottom: 16px;
+        border: 2px solid var(--border);
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    .schedule-table td {
+        display: block;
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .schedule-table td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 0;
+        width: 30%;
+        padding: 14px 12px;
+        font-weight: 700;
+        text-align: left;
+        background: var(--surface-light);
+        color: var(--primary);
+    }
+
+    .schedule-table td:last-child {
+        border-bottom: none;
+    }
+}
+
+.event-bg{
+    background: url("https://res.cloudinary.com/dwduryahi/image/upload/v1764921543/WhatsApp_Image_2025-12-05_at_12.34.58_93850c43_l2j9ts.jpg");
+    background-size: cover;
+    
+}
+.center-title h1 {
+    text-align: center;
+    color: rgb(22, 2, 2);   /* Change color here */
+    font-size: 40px;
+    font-weight: 800;
+}
+.dbug-bg{
+    background: url("https://res.cloudinary.com/dwduryahi/image/upload/v1764922188/360_F_1684162834_0aX5FdJA6GcOfFJD0AzcArU0RfI6eWx1_1_q1uzfp.jpg");
+    background-size:cover;
+}
+.bgc h1{
+    text-align: center;
+    color: rgb(255, 255, 255);   /* Change color here */
+    font-size: 40px;
+    font-weight: 800;
+
+}
+.quiz-bgc1{
+    background:url("https://img.freepik.com/free-psd/3d-rendering-questions-background_23-2151455632.jpg");
+    background-size:cover;
+}
+.bgc1 h1{
+    text-align:center;
+    color: rgb(0, 15, 128);   /* Change color here */
+    font-size: 50px;
+    font-weight: 850;
+}
+.expo-bgc2{
+    background: url("https://res.cloudinary.com/dwduryahi/image/upload/v1764926113/male-architect-presenting-project-concept-cartoon-illustration-man-engineer-standing-near-drawing-board-explaining-project-draft-and-building-flat-illustration-vector_jats5p.jpg");
+    background-size:cover;
+}
+.bgc2 h1{
+    text-align:center;
+    color:black;   /* Change color here */
+    font-size: 40px;
+    font-weight: 800;
+}
+.eve-bg{
+    background: url("https://img.freepik.com/free-vector/realistic-dynamic-fog-background_23-2149111508.jpg");
+    background-size:cover;
+}
+.bgc3 h1{
+    text-align:center;
+    color: rgb(0,0,0);   /* Change color here */
+    font-size: 50px;
+    font-weight: 800;
+}
+.bgc3 p{
+    text-align:center;
+    color: rgba(255,255,255);   /* Change color here */
+    font-size: 30px;
+    font-weight: 800;
+    font-style: italic;
+    text-decoration:underline;
+}
+.sch-bg{
+    background: url("https://media.istockphoto.com/id/1161898151/photo/close-up-of-calendar-and-alarm-clock-on-the-green-background-planning-for-business-meeting-or.jpg?s=612x612&w=0&k=20&c=lfdqaJBf6g9RU3iGwUhSkN1UbAtDNurReQBmISSClpI=");
+    background-size:cover;
+}
+.bgc4 p{
+    text-align:center;
+    color: rgb(0, 0, 0);   /* Change color here */
+    font-size: 30px;
+    font-weight: 800;
+    font-style: italic;
+    text-decoration:underline;
+}
+.bgc4 h1{
+    text-align:center;
+    color: rgb(0,0,0);   /* Change color here */
+    font-size: 50px;
+    font-weight: 800;
+}
+.guide-bg{
+    background:url("https://cdn.wallpapersafari.com/52/95/whqCFv.jpg");
+    background-size:cover;
+}
+.bgc5 p{
+    text-align:center;
+    color: rgb(0, 0, 0);   /* Change color here */
+    font-size: 30px;
+    font-weight: 500;
+    font-style: italic;
+    text-decoration:underline;
+}
+.bgc5 h1{
+    text-align:center;
+    color: rgb(0,0,0);   /* Change color here */
+    font-size: 40px;
+    font-weight: 700;
+}
+.rule-bg{
+    background:url("https://cdn.wallpapersafari.com/52/95/whqCFv.jpg");
+    background-size:cover;
+}
+.bgc6 p{
+    text-align:center;
+    color: rgb(0, 0, 0);   /* Change color here */
+    font-size: 30px;
+    font-weight: 500;
+    font-style: italic;
+    text-decoration:underline;
+}
+.bgc6 h1{
+    text-align:center;
+    color: rgb(0,0,0);   /* Change color here */
+    font-size: 40px;
+    font-weight: 700;
+}
+.lead-bg{
+    background:url("https://thumbs.dreamstime.com/b/illustration-features-six-stylized-individuals-arranged-two-rows-against-light-blue-circular-background-group-347898073.jpg");
+    background-size:cover;
+}
+.bgc7 p{
+    text-align:center;
+    color: rgb(0, 0, 0);   /* Change color here */
+    font-size: 30px;
+    font-weight: 500;
+    font-style: italic;
+    text-decoration:underline;
+}
+.bgc7 h1{
+    text-align:center;
+    color: rgb(0,0,0);   /* Change color here */
+    font-size: 40px;
+    font-weight: 700;
+}
+.con-bg{
+    background:url("https://thumbs.dreamstime.com/b/illustration-features-six-stylized-individuals-arranged-two-rows-against-light-blue-circular-background-group-347898073.jpg");
+    background-size:cover;
+}
+.bgc8 p{
+    text-align:center;
+    color: rgb(0, 0, 0);   /* Change color here */
+    font-size: 30px;
+    font-weight: 500;
+    font-style: italic;
+    text-decoration:underline;
+}
+.bgc8 h1{
+    text-align:center;
+    color: rgb(0,0,0);   /* Change color here */
+    font-size: 40px;
+    font-weight: 700;
+}
